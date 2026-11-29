@@ -5,7 +5,7 @@ I'm interested in app development and enjoy building practical applications acro
 ## About Me
 - 📱 Interested in mobile application development
 - 🌐 Interested in web development
-- 🌱 Currently learning Swift and exploring mobile and web technologies
+- 🌱 Currently learning and exploring mobile and web technologies
 
 ## Tech Stack
 - **Languages:** Python, Dart, SQL, JavaScript, TypeScript
